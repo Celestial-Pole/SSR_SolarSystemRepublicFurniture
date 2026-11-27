@@ -88,7 +88,7 @@
 		<building>
 			<supportsWallAttachments>true</supportsWallAttachments>
 			<isInert>true</isInert>
-			<isWall>true</isWall>
+			<isWall>false</isWall>
 			<isPlaceOverableWall>true</isPlaceOverableWall>
 			<ai_chillDestination>false</ai_chillDestination>
 			<paintable>true</paintable>
